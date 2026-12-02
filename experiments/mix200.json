@@ -1,0 +1,13 @@
+{
+  "note": "Thêm 200 ảnh CARLA có ô tô để kiểm tra xem độ đa dạng có cải thiện AP50 trên ảnh thật hay không.",
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "min_car": 1
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

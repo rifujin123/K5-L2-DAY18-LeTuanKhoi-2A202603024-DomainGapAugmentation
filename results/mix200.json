@@ -1,0 +1,79 @@
+{
+  "name": "mix200",
+  "seed": 0,
+  "config": {
+    "note": "Thêm 200 ảnh CARLA có ô tô để kiểm tra xem độ đa dạng có cải thiện AP50 trên ảnh thật hay không.",
+    "real": 1,
+    "synth": {
+      "count": 200,
+      "min_car": 1
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 80,
+  "labels": "0b7e68addb46",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 29,
+        "tp": 13,
+        "fp": 7,
+        "ap50": 45.1,
+        "recall": 44.8,
+        "precision": 65.0
+      },
+      "car": {
+        "support": 109,
+        "tp": 63,
+        "fp": 26,
+        "ap50": 65.8,
+        "recall": 57.8,
+        "precision": 70.8
+      },
+      "all": {
+        "support": 138,
+        "tp": 76,
+        "fp": 33,
+        "ap50": 55.5,
+        "recall": 55.1,
+        "precision": 69.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 97.9,
+        "precision": 100.0
+      }
+    }
+  }
+}

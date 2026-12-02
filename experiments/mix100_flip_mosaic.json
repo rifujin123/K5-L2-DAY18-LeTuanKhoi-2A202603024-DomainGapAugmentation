@@ -1,0 +1,16 @@
+{
+  "note": "Thêm mosaic với xác suất 0.5 để kiểm tra khả năng nhận vật thể ở nhiều tỷ lệ và vị trí.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "min_car": 1
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

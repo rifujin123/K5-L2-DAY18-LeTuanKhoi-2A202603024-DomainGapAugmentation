@@ -1,0 +1,13 @@
+{
+  "note": "Giảm từ 200 xuống 100 ảnh CARLA để xem tăng tỷ trọng ảnh thật có cải thiện AP50 hay không.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "min_car": 1
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
